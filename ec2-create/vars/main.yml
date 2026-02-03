@@ -1,0 +1,6 @@
+#SPDX-License-Identifier: MIT-0
+---
+region: "eu-north-1"
+instance_type: "t3.micro"
+ubuntu_ami: "ami-073130f74f5ffb161"
+aws_ami: "ami-04233b5aecce09244"

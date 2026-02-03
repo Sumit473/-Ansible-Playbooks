@@ -1,0 +1,12 @@
+---
+- name: Create EC2 instances
+  hosts: localhost
+  connection: local
+  roles:
+    - ec2-create
+
+- name: Init shutdown
+  hosts: all
+  become: true
+  roles:
+    - init-shutdown
